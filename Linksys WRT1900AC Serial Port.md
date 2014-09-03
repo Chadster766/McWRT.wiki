@@ -2,10 +2,6 @@
 
 Linksys WRT1900AC 
 ![](http://www.gypsy-designs.com/52.jpg)
-
-
-
-
 ![](http://www.gypsy-designs.com/51.jpg)
 
 ### This is UNDER CONSTRUCTION 
