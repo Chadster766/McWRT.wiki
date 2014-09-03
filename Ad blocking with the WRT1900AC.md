@@ -27,4 +27,4 @@ From web UI add,  Network > DHCP and DNS > Resolv and Hosts file > Additional Ho
 
 Run /tmp/dl_hosts.sh from your startup
 
-- gufus
+-gufus
