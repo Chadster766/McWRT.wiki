@@ -1,3 +1,2 @@
-Welcome to the McWRT Wiki!
+Welcome to the OpenWRT McWRT Repository Wiki!
 -
-All useful Wiki posts are welcome :smiley:
