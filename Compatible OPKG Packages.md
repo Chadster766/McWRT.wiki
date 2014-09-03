@@ -1,5 +1,3 @@
-Compatible OPKG Packages
--
 You will need to add the below line to your /etc/opkg.conf file.
 ```
 arch mvebu 100
