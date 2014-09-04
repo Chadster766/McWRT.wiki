@@ -25,3 +25,5 @@ Dismount the upper middle black cover
 Connect USB to TTL adapter to your PC and the cables to the white left side connector 
 
 Power ON the router. Run Putty with settings 115200 baud, serial and you're connected to the router.....
+
+-gufus
