@@ -19,3 +19,5 @@ Hope this works for you-all...
 Chadster Note:
 -
 Keep in mind that if the previous firmware was OpenWRT it will load that version of OpenWRT and the last settings used in OpenWRT.
+
+Also it worked for me to repeatedly turn the router on and off 3 or 4 times quickly caused it to revert to the previous firmware.
