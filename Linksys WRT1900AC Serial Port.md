@@ -21,7 +21,7 @@ Dismount the upper middle black cover
 
 ![](http://www.gypsy-designs.com/46.jpg)
 
-USB to TTL adapter ([view here](http://www.dx.com/p/usb-to-uart-5-pin-cp2102-module-serial-converter-81872#.U2rMl61dWyc))
+USB to TTL adapter ([[view here]](http://www.dx.com/p/usb-to-uart-5-pin-cp2102-module-serial-converter-81872#.U2rMl61dWyc))
 
 Connect USB to TTL adapter to your PC and the cables to the white left side connector 
 
