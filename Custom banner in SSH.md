@@ -12,6 +12,7 @@ killall dropbear
 # remove pre-logon, add custom message, restart dropbear
 dropbear -r /etc/dropbear/dropbear_rsa_host_key -d /etc/dropbear/dropbear_dss_host_key -p 4128 -s
 ```
+-
 Using username "root".
 Authenticating with public key "rsa-key-20120810"
 
@@ -23,6 +24,7 @@ Attitude Adjustment 12.09.1
 Security is enabled, and your IP address has been logged.
 
 root@AC1900:~#
+-
 
 notes:
 
