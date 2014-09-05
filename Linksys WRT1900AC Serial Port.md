@@ -1,8 +1,4 @@
 **DISCLAIMER: DO AT YOUR OWN RISK. I am not responsible for any damage or loss that you incur following the instructions or procedure explained below.**
-http://www.dx.com/p/usb-to-uart-5-pin-cp2102-module-serial-converter-81872#.U2rMl61dWyc
-
-
-
 Linksys WRT1900AC 
 ![](http://www.gypsy-designs.com/52.jpg)
 
