@@ -11,7 +11,8 @@ killall dropbear
 
 # remove pre-logon, add custom message, restart dropbear
 dropbear -r /etc/dropbear/dropbear_rsa_host_key -d /etc/dropbear/dropbear_dss_host_key -p 4128 -s
----
+```
+
 
 notes:
 
