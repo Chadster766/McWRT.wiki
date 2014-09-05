@@ -24,7 +24,6 @@ Enter 'help' for a list of built-in commands.
 
 Attitude Adjustment 12.09.1
 Security is enabled, and your IP address has been logged.
-
 root@AC1900:~#
 
 ***
