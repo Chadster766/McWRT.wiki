@@ -17,8 +17,11 @@ dropbear -r /etc/dropbear/dropbear_rsa_host_key -d /etc/dropbear/dropbear_dss_ho
 notes:
 
 Create a custom banner file, mine is in /mnt/sb1/
+
 Change "-p" to your SSH port number in the code
+
 Put the code in your startup
+
 
 ![](http://www.gypsy-designs.com/47.jpg)
 
