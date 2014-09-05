@@ -21,8 +21,7 @@ Authenticating with public key "rsa-key-20120810"
 BusyBox v1.19.4 (2014-08-23 18:51:27 CDT) built-in shell (ash)
 Enter 'help' for a list of built-in commands.
 
-Attitude Adjustment 12.09.1
-Security is enabled, and your IP address has been logged.
+Attitude Adjustment 12.09.1 Security is enabled, and your IP address has been logged.
 
 root@AC1900:~#
 
