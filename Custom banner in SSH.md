@@ -1,4 +1,4 @@
-**Tested with OpenWRT McWRT v1.0.4 Pre-release**
+**Tested with OpenWRT McWRT v1.0.4** Pre-release
 
 
 ```cpp
