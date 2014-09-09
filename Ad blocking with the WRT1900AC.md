@@ -19,15 +19,15 @@ echo "Done!" >> $DLHOSTS
 
 ***
 
-Sep  9 00:05:01 AC1900 cron.info crond[2594]: crond: USER root pid 12758 cmd /etc/usr/bin/dl_hosts.sh
+AC1900 cron.info crond[2594]: crond: USER root pid 12758 cmd /etc/usr/bin/dl_hosts.sh
 
-Sep  9 00:06:04 AC1900 daemon.info dnsmasq[3545]: read /etc/hosts - 1 addresses
+AC1900 daemon.info dnsmasq[3545]: read /etc/hosts - 1 addresses
 
-Sep  9 00:06:04 AC1900 daemon.info dnsmasq[3545]: read /tmp/hosts/6relayd - 2 addresses
+AC1900 daemon.info dnsmasq[3545]: read /tmp/hosts/6relayd - 2 addresses
 
-Sep  9 00:06:04 AC1900 daemon.info dnsmasq[3545]: read /tmp/dlhosts - 13628 addresses
+AC1900 daemon.info dnsmasq[3545]: read /tmp/dlhosts - 13628 addresses
 
-Sep  9 00:06:04 AC1900 daemon.info dnsmasq-dhcp[3545]: read /etc/ethers - 0 addresses
+AC1900 daemon.info dnsmasq-dhcp[3545]: read /etc/ethers - 0 addresses
 
 ***
 
