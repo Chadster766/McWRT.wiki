@@ -26,6 +26,7 @@ Attitude Adjustment 12.09.1 Security is enabled, and your IP address has been lo
 root@AC1900:~#
 
 ***
+([view here](http://www.gypsy-designs.com/47.jpg))
 
 
 notes:
