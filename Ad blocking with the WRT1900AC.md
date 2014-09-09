@@ -1,3 +1,10 @@
+**Tested with McWRT v1.0.4**
+
+This (which gives the possibility to add some custom hosts in either /etc/hosts or /mnt/sda1/hosts)
+
+dl_hosts.sh
+
+```cpp
 #!/bin/sh
 
 export DLHOSTS=/tmp/dlhosts_log
@@ -8,6 +15,14 @@ echo -e "\t[ \`grep -il doubleclick /tmp/dlhosts\` ] && break\n\t[ \$n -gt 5 ] &
 chmod +x /tmp/write_dlhosts
 /tmp/write_dlhosts &
 echo "Done!" >> $DLHOSTS
----
+```
 
 notes:
+
+Put dl_hosts.sh in /tmp
+
+From web UI add,  network > DHCP and DNS > Resolv and Hosts file > Additional Hosts files /tmp/dlhosts
+
+Run /tmp/dl_hosts.sh from your startup
+
+-gufus
