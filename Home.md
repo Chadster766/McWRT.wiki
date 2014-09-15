@@ -1,2 +1,3 @@
-Welcome to the OpenWRT McWRT Repository Wiki!
--
+Welcome to the McWRT Repository Wiki! McWrt is a temporary (hopefully) branch of mainline OpenWRT which focuses on issues related to the linksys WRT1900AC.
+
+There are a number of issues related to the WRT1900AC which prevent inclusion in OpenWRT. Vendors are reluctant or unable to release open source drivers or complete specifications for their latest radios. McWrt provides a place for understanding and resolving the issues which prevent support for WRT1900AC by OpenWRT
