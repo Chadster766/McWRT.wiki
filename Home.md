@@ -6,7 +6,7 @@ There are a number of issues related to the WRT1900AC which prevent inclusion in
 # Status
 What works and what doesn't work...
 
-# Installing McWrt from Linksys UI
+# Quick Install
 1. Download a current release of openwrt-armadaxp--jffs2-128k.img from the  from the [release page] (https://github.com/Chadster766/McWRT/releases) Current release is [1.0.1] (https://github.com/Chadster766/McWRT/releases/download/v1.0.4/openwrt-armadaxp--jffs2-128k.img).
 1. Login to WRT1900AC local UI
 1. Navigate to the Connectivity tab
@@ -20,3 +20,11 @@ Default SSIDs: MAMBA_2G4 and MAMBA_5G2.
 Default username: root  
 
 Default password is not set. The unit will ask you to set a default password after you login to the UI.
+
+#Returning to stock firmware
+
+1.  Download stock firmware from http://support.linksys.com/en-us/support/routers/WRT1900AC . Current release [ 1.1.8.161917] (http://downloads.linksys.com/downloads/firmware/1224701051259/FW_WRT1900AC_1.1.8.161917_prod.img)
+1. Login to the WRT1900AC web UI
+1. Select the 'System' Tab, and then 'Backup / Flash Firmware' tab
+1. In the 'Flash new firmware image' section click the 'choose file' button and select your firmware
+1.Click 'flash image'
