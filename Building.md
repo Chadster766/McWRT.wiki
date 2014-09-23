@@ -1,5 +1,3 @@
-# draft
-
 McWRT is built like stock OpenWRT. For consistency, this documentation is based on a minimal Debian Wheezy install.
 
 First we must install some build dependencies.
