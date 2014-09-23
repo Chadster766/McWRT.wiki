@@ -1,23 +1,23 @@
 # draft
 
-McWRT is built exactly like stock OpenWRT. For consistency, this documentation is based on a minimal Debian Wheezy install.
+McWRT is built like stock OpenWRT. For consistency, this documentation is based on a minimal Debian Wheezy install.
 
 First we must install some build dependencies.
 
 ``` 
-apt-get install git make gcc g++ bzip2 unzip libz-dev gawk python libncurses5-dev
+sudo apt-get install build-essential flex gettext git gwak libncurses5-dev make python pkg-config python unzip zlib1g-dev
 ```
 
 The version of subversion in Wheezy too old to work correctly with all of the OpenWrt package feeds so we will install a more recent version from [wheezy-backports] (
 http://backports.debian.org/).
 
 ```
-echo "deb http://ftp.us.debian.org/debian/ wheezy-backports main" | sudo tee -a /etc/apt/sources.list
-apt-get update
-apt-get -t wheezy-backports install subversion
+sudo echo "deb http://ftp.us.debian.org/debian/ wheezy-backports main" | sudo tee -a /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get -t wheezy-backports install subversion
 ```
 
-Clone the McWrt repository into our local computer.
+Clone the McWrt repository into your local computer.
 
 ```
 git clone https://github.com/Chadster766/McWRT.git
@@ -35,9 +35,32 @@ Update package feeds.
 ./update.sh
 ```
 
-McWRT comes with a configuration file which is known to work with an WRT1900AC so we can skip the configuration step and do straight to the build.
+Change line 20 of file package/feeds/packages/cyrus-sasl/Makefile
+PKG_FIXUP:=autoreconf libtool
+
+```
+nano package/feeds/packages/cyrus-sasl/Makefile
+```
+
+```
+PKG_FIXUP:=autoreconf libtool
+```
+
+McWRT comes with a configuration file (.config) which works with an WRT1900AC. To prevent sporadic build failures it works best to refresh the configuration file.
+
+```
+make menuconfig
+Exit
+Save
+```  
 
 ```
 make V=s
 ```
 
+Finally, to speed the build process you can run parallel build jobs with the 'j' flag. For example
+
+```
+make -j8 V=s
+```
+where '8' is not number of cores on you processor. NOTE! I have experience many random build failures when doing the build with multiple threads. Sometimes the build can be recovered by running "make V=s" other times you must do a 'make distclean' in order to rebuild from the beginning. 
