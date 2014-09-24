@@ -6,7 +6,7 @@ First we must install some build dependencies.
 sudo apt-get install build-essential flex gettext git gawk libncurses5-dev make pkg-config python unzip zlib1g-dev
 ```
 
-The version of subversion in Wheezy too old to work correctly with all of the OpenWrt package feeds so we will install a more recent version from [wheezy-backports] (
+The version of subversion in Wheezy is too old to work correctly with all of the OpenWrt package feeds so we will install a more recent version from [wheezy-backports] (
 http://backports.debian.org/).
 
 ```
