@@ -3,7 +3,7 @@ McWRT is built like stock OpenWRT. For consistency, this documentation is based 
 First we must install some build dependencies.
 
 ``` 
-sudo apt-get install build-essential flex gettext git gwak libncurses5-dev make python pkg-config python unzip zlib1g-dev
+sudo apt-get install build-essential flex gettext git gawk libncurses5-dev make pkg-config python unzip zlib1g-dev
 ```
 
 The version of subversion in Wheezy too old to work correctly with all of the OpenWrt package feeds so we will install a more recent version from [wheezy-backports] (
