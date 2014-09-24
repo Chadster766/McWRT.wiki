@@ -61,4 +61,4 @@ Finally, to speed the build process you can run parallel build jobs with the 'j'
 ```
 make -j8 V=s
 ```
-where '8' is not number of cores on you processor. NOTE! I have experience many random build failures when doing the build with multiple threads. Sometimes the build can be recovered by running "make V=s" other times you must do a 'make distclean' in order to rebuild from the beginning. 
+where '8' is the number of cores on you processor. NOTE! I have experience many random build failures when doing the build with multiple threads. Sometimes the build can be recovered by running "make V=s" other times you must do a 'make distclean' in order to rebuild from the beginning. 
