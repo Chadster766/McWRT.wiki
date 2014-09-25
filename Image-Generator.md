@@ -12,7 +12,13 @@ At this stage in McWrt development, the Image Generator is particularly useful f
 
 ## Download
 
-## Generate
+TODO
+
+## Generate Image
+
+```
+make image PROFILE=XXX PACKAGES="pkg1 pkg2 pkg3 -pkg4 -pkg5 -pkg6" FILES=files/
+```
 
 ### Profile
 
