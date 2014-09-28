@@ -1,0 +1,29 @@
+# Draft
+There has recently been a good deal of activity around McWrt. This page is intended to be central reference about the status of various aspects of the projects
+
+## OpenWrt Base
+
+McWrt is currently working on **Attitude Adjustment**. Several people have been using McWRT as their everyday routers for several weeks. Work has stopped on **barrier breaker** due to lack of stability when McWrt started.
+
+## Drivers
+
+The current sticking point with regards to including WRT1900AC support in OpenWRT is the availability and quality of the necessary open source drivers.
+
+### Wifi
+Marvell 88W8864
+
+### Switch
+Marvell 88E6172
+
+### Led Driver
+Texas Instruments TLC59116
+
+### NAND
+NAND support depends on patching the kernelhttps://github.com/torvalds/linux/blob/master/Documentation/devicetree/bindings/mtd/pxa3xx-nand.txt
+
+Ideally these drivers will be correct and compliant with current linux kernel standards to be accepted upstream in the kernel.
+
+## OpenWRT Building and configuring.
+The Wrt1900AC code must build and configure according to current OpenWRT standards. This appears to mostly be done. Minor tweaks required to meet standards.
+
+.....
