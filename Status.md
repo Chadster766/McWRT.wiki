@@ -11,6 +11,9 @@ The current sticking point with regards to including WRT1900AC support in OpenWR
 
 ### Wifi
 Marvell 88W8864
+mmilburn: I was initially pretty concerned about the wlan driver.  But after some more looking around, I'm more confident that we can achieve a working OpenWRT compatible driver.  Read this: https://lists.openwrt.org/pipermail/openwrt-devel/2014-April/025066.html
+
+It looks like we need to make tweaks the mwl8k driver to get support.  Of course doing this is non-trivial, but things look WAY better than my initial impression.
 
 ### Switch
 Marvell 88E6172
