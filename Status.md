@@ -19,6 +19,8 @@ It looks like we need to make tweaks the mwl8k driver to get support.  Of course
 ### Switch
 Marvell 88E6172
 
+[implementation ticket](../../issues/20)
+
 ### Led Driver
 Texas Instruments TLC59116
 
