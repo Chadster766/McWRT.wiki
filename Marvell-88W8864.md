@@ -5,7 +5,7 @@ Here's the total changes made to the mwl8k driver to add support for the 8764:
 
 [second commit](https://github.com/torvalds/linux/commit/98929824eec490984e42ac9dc3b96f7f12033996#diff-1122dfc645c5bf741eac0c306981acd2)
 
-The 8864 is closely related to the 8764 (they use the same firmware).  Notice just how little of the driver was changed (it was mostly refactoring existing code).  Support for things like 80Mhz bands will have to be added, but wow, there's like nothing there...
+The 8864 is closely related to the 8764 (according to my interpretation of the code they use the same firmware).  Notice just how little of the driver was changed (it was mostly refactoring existing code).  Support for things like 80Mhz bands will have to be added, but wow, there's like nothing there...
 
 I expect most of the work by the code in the "core" directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
 
