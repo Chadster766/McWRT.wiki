@@ -7,7 +7,7 @@ Here's the total changes made to the mwl8k driver to add support for the 8764:
 
 The 8864 is closely related to the 8764 (they use the same firmware).  Notice just how little of the driver was changed (it was mostly refactoring existing code).  Support for things like 80Mhz bands will have to be added, but wow, there's like nothing there...
 
-I expect most of the work by the code in the core directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
+I expect most of the work by the code in the "core" directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
 
 ## Changes vs [wlan-smileplug](https://github.com/kmihelich/wlan-smileplug)
 
