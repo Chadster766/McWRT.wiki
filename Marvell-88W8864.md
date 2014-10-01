@@ -1,4 +1,4 @@
-## Summary of potentially non-trivial changes vs [wlan-smileplug](https://github.com/kmihelich/wlan-smileplug)
+## Changes vs [wlan-smileplug](https://github.com/kmihelich/wlan-smileplug)
 
 ### Driver
 ```
