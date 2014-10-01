@@ -1,7 +1,7 @@
 ## Changes vs [wlan-smileplug](https://github.com/kmihelich/wlan-smileplug)
 
 ### Driver
-```
+
 diff -ubr ~/wlan-smileplug/driver driver | diffstat | grep -v ' 3' | grep -v 88W8764 | grep -v changed
  ap8xLnxApi.c   | 1229
  ap8xLnxDesc.c  |   23
@@ -18,10 +18,10 @@ diff -ubr ~/wlan-smileplug/driver driver | diffstat | grep -v ' 3' | grep -v 88W
  ap8xLnxWlLog.c |    5
  ap8xLnxWlLog.h |    4
  ap8xLnxXmit.c  |  457
-```
+
 
 ### Core
-```
+
 diff -ubr ~/wlan-smileplug/core core | diffstat | grep -v ' 3' | grep -v changed
  api/wlApi.h               |    9
  dbg/wldebug.c             |   45 ++-
@@ -78,4 +78,3 @@ diff -ubr ~/wlan-smileplug/core core | diffstat | grep -v ' 3' | grep -v changed
  wlsys/linkmgt.c           |   26 +
  wlsys/packet.c            |  559 +++++++++++++++++++++++++++++++++-----
  wlsys/w81init.c           |    7
-```
