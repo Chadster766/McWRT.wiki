@@ -5,6 +5,7 @@
 
 # copy the custom banner into OS
 cp /mnt/sdb1/banner /tmp
+cp /mnt/sdb1/banner /etc
 
 # kill dropbear
 killall dropbear
