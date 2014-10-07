@@ -9,6 +9,20 @@ The 8864 is closely related to the 8764 (according to my interpretation of the m
 
 I expect most of the work by the code in the "core" directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
 
+## mrvl_wlan_v7drv: looking at 88W8864 specific changes
+Handy way to dump all the ifdefs:
+```
+for i in `find -type f`
+do
+ifdef="$(awk '/#ifdef SOC_W8864/,/#endif|^$/' $i)"
+if [ -n "$ifdef" ]
+then
+echo $i:
+echo $ifdef
+fi
+done
+```
+
 ## mrvl_wlan_v7drv vs [wlan-smileplug](https://github.com/kmihelich/wlan-smileplug)
 
 ### Driver
