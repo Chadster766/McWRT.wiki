@@ -1,3 +1,9 @@
+##Progress
+My untested hackjob if you're so inclined:
+https://github.com/mmilburn/linux/commit/1878a702874d640af1e9d7f8c02a6cff47d16365
+
+Don't try it unless you know what you're doing.  I've only confirmed it compiles.
+
 ## Scope of work
 Here's the total changes made to the mwl8k driver to add support for the 8764:
 
