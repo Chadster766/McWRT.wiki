@@ -20,7 +20,7 @@ Handy way to dump all the ifdefs:
 ```
 for i in `find -type f`
 do
-ifdef="$(awk '/#ifdef SOC_W8864/,/#endif|^$/' $i)"
+ifdef="$(awk '/SOC_W8864/,/#endif|^$/' $i)"
 if [ -n "$ifdef" ]
 then
 echo $i:
