@@ -31,7 +31,7 @@
 * Driver details: 88E6172 (switch)
     * Belkin patch contains reference driver ([I posted the code on github](https://github.com/mmilburn/marvell-switch))
     * OpenWRT uses swconfig (what's that?)
-    * swconfig code for 88E6171 (not '72) already exists!
+    * swconfig code for 88E6171 (not '72) [already exists](http://patchwork.openwrt.org/patch/5855/)!
     * Closely related (how close?)
     ![Switch specifications breif](https://cloud.githubusercontent.com/assets/3363087/4553305/da2b10e2-4e96-11e4-9b42-5a64a13c935e.png)
 
