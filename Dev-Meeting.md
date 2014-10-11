@@ -5,7 +5,7 @@
     * Wifi driver 88W8864
     * Switch driver 88E6172
     * mvneta (already implemented! In newer kernel versions...)
-    * Something I missed?
+    * Something I missed (fan control, temp reading...)?
 
 * Driver details: Architecture
     * Armada XP / mvebu (in newer kernel releases)
