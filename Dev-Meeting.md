@@ -29,7 +29,7 @@
     ![88W8764 Block diagram](https://cloud.githubusercontent.com/assets/3363087/4601085/851c641a-50ea-11e4-93a0-a397fc812f86.png)
 
 * Driver details: 88E6172 (switch)
-    * Belkin patch contains reference driver (I posted the code on github)
+    * Belkin patch contains reference driver ([I posted the code on github](https://github.com/mmilburn/marvell-switch))
     * OpenWRT uses swconfig (what's that?)
     * swconfig code for 88E6171 (not '72) already exists!
     * Closely related (how close?)
@@ -39,6 +39,7 @@
     * Ethernet interface on the Armada XP chip (MV78230)
     * GbE on the block diagram
     * Already exists! (in newer kernels)
+    * Necessary to talk to the switch (hook in point for Belkin switch patch)?
     * FIXED_PHY
 
 * Minor sticking point
@@ -52,6 +53,7 @@
     * linux/Documentation is your best friend
     * It's the blind leading the blind, but I'll show you everything I've learned
     * What does all the kernel work buy us?
+    * Backporting
 
 ### In the interim
 * What userspace packages are important?
@@ -89,5 +91,6 @@
 * Educated guesses (what makes sense from an engineering standpoint)
 * [linux/Documentation!](https://github.com/torvalds/linux/tree/master/Documentation)
 * Looking at code [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv)
-* Looking at the GPLed Linksys firmware (useful... sometimes)
+* Looking at the GPLed Linksys firmware (useful... sometimes. Gave me switch evidence)
+* [This email](https://lists.openwrt.org/pipermail/openwrt-devel/2014-April/025066.html) got me going in the right direction with the wifi driver
 * Googling ad naseum
