@@ -39,7 +39,7 @@
     * Ethernet interface on the Armada XP chip (MV78230)
     * GbE on the block diagram
     * Already exists! (in newer kernels)
-    * Necessary to talk to the switch (hook in point for Belkin switch patch)?
+    * Necessary to talk to the switch? (hook in point for Belkin switch patch)
     * FIXED_PHY
 
 * Minor sticking point
