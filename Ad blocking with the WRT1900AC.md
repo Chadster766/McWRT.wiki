@@ -1,4 +1,4 @@
-**Tested with McWRT v1.0.5** 
+**Tested with OpenWRT McWRT v1.0.5** 
 
 This (which gives the possibility to add some custom hosts in either /etc/hosts or /mnt/sda1/hosts)
 
