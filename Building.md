@@ -62,3 +62,17 @@ Finally, to speed the build process you can run parallel build jobs with the 'j'
 make -j8 V=s
 ```
 where '8' is the number of cores on you processor. NOTE! I have experience many random build failures when doing the build with multiple threads. Sometimes the build can be recovered by running "make V=s" other times you must do a 'make distclean' in order to rebuild from the beginning. 
+
+Cleaning your build environment:
+-
+ 1. cd attitude_adjustment/scripts/config
+ 2. make clean
+ 3. cd attitude_adjustment/scripts/feeds clean
+ 4. cd attitude_adjustment
+ 5. make dirclean
+ 6. make clean
+ 4. attitude_adjustment/update.sh
+ 5. vim attitude_adjustment/package/feeds/packages/cyrus-sasl/Makefile
+ 6. change line 20 to PKG_FIXUP:=autoreconf libtool
+ 5. make oldconfig
+ 6. make V=s
