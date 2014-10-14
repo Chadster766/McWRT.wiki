@@ -4,6 +4,149 @@ https://github.com/mmilburn/linux/commit/1878a702874d640af1e9d7f8c02a6cff47d1636
 
 Don't try it unless you know what you're doing.  I've only confirmed it compiles.
 
+##Important Files & Functions
+Contains firmware command packet definitions:
+wlan-v7/core/incl/hostcmd.h
+
+Firmware command calls:
+wlan-v7/driver/linux/ap8xLnxFwcmd.c
+
+functions in ap8xLnxFwcmd.c with 8864 related changes:  
+wlFwSetRate  
+wlFwSetApBeacon  
+wlFwSetChannel  
+wlFwMultiBssApplySettings  
+wlFwSetMaxTxPwr  
+wlFwSetRCcal (probably not that important)  
+wlFwGetTemp (probably not that important)  
+wlFwSetVHTOpMode  
+
+##Firmware command mapping
+
+Keep in mind, not all firmware commands are necessary for full functionality.  The 88W8764 works great with the current mwl8k firmware command set.
+
+value|ap8x firmware command|mwl8k firmware command
+-----|---------------------|----------------------
+0x0000|HostCmd_CMD_NONE|MWL8K_CMD_GET
+0x0001|HostCmd_CMD_CODE_DNLD|MWL8K_CMD_CODE_DNLD
+0x0003|HostCmd_CMD_GET_HW_SPEC|MWL8K_CMD_GET_HW_SPEC
+0x0004|HostCmd_CMD_SET_HW_SPEC|MWL8K_CMD_SET_HW_SPEC
+0x0010|HostCmd_CMD_MAC_MULTICAST_ADR|MWL8K_CMD_MAC_MULTICAST_ADR
+0x0014|HostCmd_CMD_802_11_GET_STAT|MWL8K_CMD_GET_STAT
+0x0019|HostCmd_CMD_MAC_REG_ACCESS|not implemented
+0x001a|HostCmd_CMD_BBP_REG_ACCESS|MWL8K_CMD_BBP_REG_ACCESS
+0x001b|HostCmd_CMD_RF_REG_ACCESS|not implemented
+0x001c|HostCmd_CMD_802_11_RADIO_CONTROL|MWL8K_CMD_RADIO_CONTROL
+0x001d|HostCmd_CMD_MEM_ADDR_ACCESS|not implemented
+0x001e|HostCmd_CMD_802_11_RF_TX_POWER|MWL8K_CMD_RF_TX_POWER
+0x001f|HostCmd_CMD_802_11_TX_POWER|MWL8K_CMD_TX_POWER
+0x0020|HostCmd_CMD_802_11_RF_ANTENNA|MWL8K_CMD_RF_ANTENNA
+0x002A|HostCmd_CMD_DUTY_CYCLE_TEST|not implemented
+0x0031|HostCmd_CMD_SET_BA_PARAMS|not implemented
+0x0032|HostCmd_CMD_SET_CFP|not implemented
+0x0033|HostCmd_CMD_SET_HCCA|not implemented
+0x0034|HostCmd_CMD_SET_MEDIUM_TIME|not implemented
+0x0040|HostCmd_CMD_MFG_COMMAND|not implemented
+0x0050|HostCmd_CMD_BROADCAST_SSID_ENABLE|not implemented
+0x0100|HostCmd_CMD_SET_BEACON|MWL8K_CMD_SET_BEACON
+0x0107|HostCmd_CMD_SET_PRE_SCAN|MWL8K_CMD_SET_PRE_SCAN
+0x0108|HostCmd_CMD_SET_POST_SCAN|MWL8K_CMD_SET_POST_SCAN
+0x010a|HostCmd_CMD_SET_RF_CHANNEL|MWL8K_CMD_SET_RF_CHANNEL
+0x010c|HostCmd_CMD_SET_SENDPSPOLL|not implemented
+0x010d|HostCmd_CMD_SET_AID|MWL8K_CMD_SET_AID
+0x010e|HostCmd_CMD_SET_INFRA_MODE|not implemented
+0x010f|HostCmd_CMD_SET_G_PROTECT_FLAG|not implemented
+0x0110|HostCmd_CMD_SET_RATE|MWL8K_CMD_SET_RATE
+0x0111|HostCmd_CMD_SET_FINALIZE_JOIN|MWL8K_CMD_SET_FINALIZE_JOIN
+0x0113|HostCmd_CMD_802_11_RTS_THSD|MWL8K_CMD_RTS_THRESHOLD
+0x0114|HostCmd_CMD_802_11_SET_SLOT|MWL8K_CMD_SET_SLOT
+0x0115|HostCmd_CMD_SET_EDCA_PARAMS|MWL8K_CMD_SET_EDCA_PARAMS
+0x0116|HostCmd_CMD_802_11_BOOST_MODE|not implemented
+0x0118|HostCmd_CMD_PARENT_TSF|not implemented
+0x0119|HostCmd_CMD_RPI_DENSITY|not implemented
+0x011A|HostCmd_CMD_CCA_BUSY_FRACTION|not implemented
+0x011b|HostCmd_CMD_LED_GET_STATE|not implemented
+0x011c|HostCmd_CMD_LED_SET_STATE|not implemented
+0x011d|HostCmd_CMD_STOP_BEACON|not implemented
+0x0120|HostCmd_CMD_802_11H_DETECT_RADAR|not implemented
+0x0121|HostCmd_CMD_802_11H_QUERY_DETECT_INFO|not implemented
+0x0122|HostCmd_CMD_802_11_RF_TX_POWER_REAL|not implemented
+0x0123|HostCmd_CMD_SET_WMM_MODE|MWL8K_CMD_SET_WMM_MODE
+0x0124|HostCmd_CMD_HT_GUARD_INTERVAL|not implemented
+0x0125|HostCmd_CMD_MIMO_CONFIG|MWL8K_CMD_MIMO_CONFIG
+0x0126|HostCmd_CMD_SET_FIXED_RATE|MWL8K_CMD_USE_FIXED_RATE
+0x0127|HostCmd_CMD_SET_IES|not implemented
+0x0128|HostCmd_CMD_SET_REGION_POWER|not implemented
+0x0129|HostCmd_CMD_SET_LINKADAPT_CS_MODE|not implemented
+0x0140|HostCmd_CMD_HT_GF_MODE|not implemented
+0x0141|HostCmd_CMD_HT_TX_STBC|not implemented
+0x01ff|HostCmd_CMD_SET_PASSTHRU|not implemented
+0x0201|HostCmd_CMD_SET_EAPOL_START|not implemented
+0x0202|HostCmd_CMD_SET_MAC_ADDR|MWL8K_CMD_SET_MAC_ADDR
+0x0203|HostCmd_CMD_SET_RATE_ADAPT_MODE|MWL8K_CMD_SET_RATEADAPT_MODE
+0x0204|HostCmd_CMD_GET_NOISE_LEVEL|not implemented
+0x0205|HostCmd_CMD_GET_WATCHDOG_BITMAP|MWL8K_CMD_GET_WATCHDOG_BITMAP
+0x0206|HostCmd_CMD_DEL_MAC_ADDR|MWL8K_CMD_DEL_MAC_ADDR
+0x0fff|HostCmd_CMD_LED_SET_INFORMATION|not implemented
+0x1100|HostCmd_CMD_BSS_START|MWL8K_CMD_BSS_START
+0x1101|HostCmd_CMD_AP_BEACON|not implemented
+0x1102|HostCmd_CMD_UPDATE_PROBE|not implemented
+0x1103|HostCmd_CMD_UPDATE_TIM|not implemented
+0x1110|HostCmd_CMD_WDS_ENABLE|not implemented
+0x1112|HostCmd_CMD_SET_KEEP_ALIVE|not implemented
+0x1113|HostCmd_CMD_SET_BURST_MODE|not implemented
+0x1114|HostCmd_CMD_SET_APMODE|not implemented
+0x1117|HostCmd_CMD_AP_SCAN_FINISH|not implemented
+0x1118|HostCmd_CMD_AP_BURST_MODE|not implemented
+0x1119|HostCmd_CMD_AP_SET_STANDBY|not implemented
+0x1120|HostCmd_CMD_GET_HW_CAPABILITY|not implemented
+0x1121|HostCmd_CMD_SET_SWITCH_CHANNEL|not implemented
+0x1122|HostCmd_CMD_UPDATE_ENCRYPTION|MWL8K_CMD_UPDATE_ENCRYPTION
+0x1123|HostCmd_CMD_UPDATE_STADB|MWL8K_CMD_UPDATE_STADB
+0x1124|HostCmd_CMD_SET_LOOPBACK_MODE|not implemented
+0x1125|HostCmd_CMD_BASTREAM|MWL8K_CMD_BASTREAM
+0x1126|HostCmd_CMD_SET_RIFS|not implemented
+0x1128|HostCmd_CMD_SET_SPECTRUM_MGMT|not implemented
+0x1129|HostCmd_CMD_SET_POWER_CONSTRAINT|not implemented
+0x1130|HostCmd_CMD_SET_COUNTRY_CODE|not implemented
+0x1131|HostCmd_CMD_SET_N_PROTECT_FLAG|not implemented
+0x1132|HostCmd_CMD_SET_N_PROTECT_OPMODE|not implemented
+0x1133|HostCmd_CMD_SET_OPTIMIZATION_LEVEL|not implemented
+0x1134|HostCmd_CMD_GET_CALTABLE|not implemented
+0x1135|HostCmd_CMD_SET_MIMOPSHT|not implemented
+0x1136|HostCmd_CMD_SET_WSC_IE|not implemented
+0x1137|HostCmd_CMD_GET_RATETABLE|not implemented
+0x1138|HostCmd_CMD_GET_BEACON|not implemented
+0x1139|HostCmd_CMD_SET_REGION_CODE|not implemented
+0x1140|HostCmd_CMD_SET_POWERSAVESTATION|not implemented
+0x1141|HostCmd_CMD_SET_TIM|not implemented
+0x1142|HostCmd_CMD_GET_TIM|not implemented
+0x1143|HostCmd_CMD_GET_SEQNO|not implemented
+0x1144|HostCmd_CMD_SET_RXPATHOPT|not implemented
+0x1148|HostCmd_CMD_FW_FLUSH_TIMER|not implemented
+0x1149|HostCmd_CMD_SET_11N_20_40_CHANNEL_SWITCH|not implemented
+0x1150|HostCmd_CMD_SET_CDD|not implemented
+0x1151|HostCmd_CMD_SET_BF|not implemented
+0x1152|HostCmd_CMD_SET_NOACK|not implemented
+0x1153|HostCmd_CMD_SET_NOSTEER|not implemented
+0x1154|HostCmd_CMD_SET_TXHOP|not implemented
+0x1155|HostCmd_CMD_SET_BFTYPE|not implemented
+0x1156|HostCmd_CMD_SET_SPECTRAL_ANALYSIS|not implemented
+0x1157|HostCmd_CMD_CAU_REG_ACCESS|not implemented
+0x1158|HostCmd_CMD_RC_CAL|not implemented
+0x1159|HostCmd_CMD_GET_TEMP|not implemented
+0x1160|HostCmd_CMD_GET_QUEUE_STATS|not implemented
+0x1161|HostCmd_CMD_RESET_QUEUE_STATS|not implemented
+0x1162|HostCmd_CMD_QSTATS_SET_SA|not implemented
+0x1163|HostCmd_CMD_SET_BW_SIGNALLING|not implemented
+0x1164|HostCmd_CMD_GET_CONSEC_TXFAIL_ADDR|not implemented
+0x1165|HostCmd_CMD_SET_TXFAILLIMIT|not implemented
+0x1166|HostCmd_CMD_GET_TXFAILLIMIT|not implemented
+0x1167|HostCmd_CMD_SET_WAPI_IE|not implemented
+0x1168|HostCmd_CMD_SET_VHT_OP_MODE|not implemented
+0x1169|HostCmd_CMD_LED_CTRL|not implemented
+0x2000|HostCmd_CMD_TEST_SET_RATE_TABLE|not implemented
+
 ## Scope of work
 Here's the total changes made to the mwl8k driver to add support for the 8764:
 
