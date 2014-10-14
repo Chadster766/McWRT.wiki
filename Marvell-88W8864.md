@@ -1,3 +1,6 @@
+## TODO
+* Figure out what AMPDU is all about
+
 ## Scope of work
 Here's the total changes made to the mwl8k driver to add support for the 8764:
 
