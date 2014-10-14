@@ -2,7 +2,7 @@
 My untested hackjob if you're so inclined:
 https://github.com/mmilburn/linux/commit/1878a702874d640af1e9d7f8c02a6cff47d16365
 
-Don't try it unless you know what you're doing.  I've only confirmed it compiles.
+Don't try it unless you know what you're doing.  I've only confirmed it compiles.  At best it should only do a/b/g/n.
 
 ##Important Files & Functions
 Contains firmware command packet definitions:
