@@ -162,49 +162,49 @@ value|ap8x firmware command|mwl8k firmware command
 
 ## Changed firmware command packets
 
-```
- 968 typedef PACK_START struct tagChnFlags11ac
- 969 {
- 970         UINT32  FreqBand: 6;//bit0=1: 2.4GHz,bit1=1: 4.9GHz,bit2=1: 5GHz,bit3=1: 5.2GHz,
- 971         UINT32  ChnlWidth: 5;//bit6=1:10MHz, bit7=1:20MHz, bit8=1:40MHz
- 972         UINT32  ActPrimary: 3;//000: 1st 20MHz chan, 001:2nd 20MHz chan, 011:3rd 20MHz chan, 100:4th 20MHz chan
- 973         UINT32  Reserved: 18;
- 974 } CHNL_FLAGS_11AC, *PCHNL_FLAGS_11AC;
- 975 #endif
- 976
- 977 typedef PACK_START struct tagChnFlags
- 978 {
- 979         UINT32  FreqBand: 6;//bit0=1: 2.4GHz,bit1=1: 4.9GHz,bit2=1: 5GHz,bit3=1: 5.2GHz,
- 980         UINT32  ChnlWidth: 5;//bit6=1:10MHz, bit7=1:20MHz, bit8=1:40MHz
- 981         UINT32  ExtChnlOffset: 2;//00: no extension, 01:above, 11:below
- 982         UINT32  Reserved: 19;
- 983 } CHNL_FLAGS, *PCHNL_FLAGS;
- 984
- 985 //          Define data structure for HostCmd_CMD_802_11_RF_CHANNEL
- 986 typedef PACK_START struct tagHostCmd_FW_RF_CHANNEL {
- 987         FWCmdHdr    CmdHdr;
- 988         UINT16      Action;
- 989         UINT8       CurrentChannel;
- 990 #ifdef SOC_W8864
- 991         CHNL_FLAGS_11AC ChannelFlags;
- 992 #else
- 993         CHNL_FLAGS      ChannelFlags;
- 994 #endif
- 995         /*UINT8        initRateTable;  *//* un-used field in current FW */
- 996 } PACK_END HostCmd_FW_SET_RF_CHANNEL, *PHostCmd_FW_SET_RF_CHANNEL;
+```C
+typedef PACK_START struct tagChnFlags11ac
+{
+        UINT32  FreqBand: 6;//bit0=1: 2.4GHz,bit1=1: 4.9GHz,bit2=1: 5GHz,bit3=1: 5.2GHz,
+        UINT32  ChnlWidth: 5;//bit6=1:10MHz, bit7=1:20MHz, bit8=1:40MHz
+        UINT32  ActPrimary: 3;//000: 1st 20MHz chan, 001:2nd 20MHz chan, 011:3rd 20MHz chan, 100:4th 20MHz chan
+        UINT32  Reserved: 18;
+} CHNL_FLAGS_11AC, *PCHNL_FLAGS_11AC;
+#endif
+
+typedef PACK_START struct tagChnFlags
+{
+        UINT32  FreqBand: 6;//bit0=1: 2.4GHz,bit1=1: 4.9GHz,bit2=1: 5GHz,bit3=1: 5.2GHz,
+        UINT32  ChnlWidth: 5;//bit6=1:10MHz, bit7=1:20MHz, bit8=1:40MHz
+        UINT32  ExtChnlOffset: 2;//00: no extension, 01:above, 11:below
+        UINT32  Reserved: 19;
+} CHNL_FLAGS, *PCHNL_FLAGS;
+
+//          Define data structure for HostCmd_CMD_802_11_RF_CHANNEL
+typedef PACK_START struct tagHostCmd_FW_RF_CHANNEL {
+        FWCmdHdr    CmdHdr;
+        UINT16      Action;
+        UINT8       CurrentChannel;
+#ifdef SOC_W8864
+        CHNL_FLAGS_11AC ChannelFlags;
+#else
+        CHNL_FLAGS      ChannelFlags;
+#endif
+        /*UINT8        initRateTable;  *//* un-used field in current FW */
+} PACK_END HostCmd_FW_SET_RF_CHANNEL, *PHostCmd_FW_SET_RF_CHANNEL;
 ```
 
-```
-2922 typedef PACK_START struct tagHostCmd_FW_GET_RATETABLE
-2923 {
-2924         FWCmdHdr    CmdHdr;
-2925         UINT8       Addr[6];
-2926         #ifdef SOC_W8864
-2927         UINT32     SortedRatesIndexMap[2*RATE_ADAPT_MAX_SUPPORTED_RATES];               //Multiply 2 because 2 DWORD in rate info
-2928         #else
-2929         UINT32     SortedRatesIndexMap[RATE_ADAPT_MAX_SUPPORTED_RATES];
-2930         #endif
-2931 } PACK_END HostCmd_FW_GET_RATETABLE, *PHostCmd_FW_GET_RATETABLE;
+```C
+typedef PACK_START struct tagHostCmd_FW_GET_RATETABLE
+{
+        FWCmdHdr    CmdHdr;
+        UINT8       Addr[6];
+        #ifdef SOC_W8864
+        UINT32     SortedRatesIndexMap[2*RATE_ADAPT_MAX_SUPPORTED_RATES];               //Multiply 2 because 2 DWORD in rate info
+        #else
+        UINT32     SortedRatesIndexMap[RATE_ADAPT_MAX_SUPPORTED_RATES];
+        #endif
+} PACK_END HostCmd_FW_GET_RATETABLE, *PHostCmd_FW_GET_RATETABLE;
 ```
 
 ## mrvl_wlan_v7drv: looking at 88W8864 specific changes
