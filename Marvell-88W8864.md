@@ -1,3 +1,14 @@
+## Scope of work
+Here's the total changes made to the mwl8k driver to add support for the 8764:
+
+[first commit](https://github.com/torvalds/linux/commit/d926dc7de89ca3caa550a393b2a00715acb744ea#diff-1122dfc645c5bf741eac0c306981acd2)
+
+[second commit](https://github.com/torvalds/linux/commit/98929824eec490984e42ac9dc3b96f7f12033996#diff-1122dfc645c5bf741eac0c306981acd2)
+
+The 8864 is closely related to the 8764 (according to my interpretation of the mrvl_wlan_v7drv code they use the same firmware).  Notice just how little of the driver was changed (it was mostly refactoring existing code).  Support for things like 80Mhz bands will have to be added, but wow, there's like nothing there...
+
+I expect most of the work by the code in the "core" directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
+
 ##Progress
 My untested hackjob if you're so inclined:
 https://github.com/mmilburn/linux/commit/1878a702874d640af1e9d7f8c02a6cff47d16365
@@ -197,19 +208,8 @@ value|ap8x firmware command|mwl8k firmware command
 2931 } PACK_END HostCmd_FW_GET_RATETABLE, *PHostCmd_FW_GET_RATETABLE;
 ```
 
-## Scope of work
-Here's the total changes made to the mwl8k driver to add support for the 8764:
-
-[first commit](https://github.com/torvalds/linux/commit/d926dc7de89ca3caa550a393b2a00715acb744ea#diff-1122dfc645c5bf741eac0c306981acd2)
-
-[second commit](https://github.com/torvalds/linux/commit/98929824eec490984e42ac9dc3b96f7f12033996#diff-1122dfc645c5bf741eac0c306981acd2)
-
-The 8864 is closely related to the 8764 (according to my interpretation of the mrvl_wlan_v7drv code they use the same firmware).  Notice just how little of the driver was changed (it was mostly refactoring existing code).  Support for things like 80Mhz bands will have to be added, but wow, there's like nothing there...
-
-I expect most of the work by the code in the "core" directory of the current driver to be already implemented by mac80211/cfg80211/nl80211 wireless API.
-
 ## mrvl_wlan_v7drv: looking at 88W8864 specific changes
-Handy way to dump all the ifdefs:
+Handy way to dump all the ifdefs (assuming you're in the wlanv7 dir):
 ```
 for i in `find -type f`
 do
