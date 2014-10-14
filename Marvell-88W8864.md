@@ -209,7 +209,7 @@ typedef PACK_START struct tagHostCmd_FW_GET_RATETABLE
 
 ## mrvl_wlan_v7drv: looking at 88W8864 specific changes
 Handy way to dump all the ifdefs (assuming you're in the wlanv7 dir):
-```
+```bash
 for i in `find -type f`
 do
 ifdef="$(awk '/SOC_W8864/,/#endif|^$/' $i)"
