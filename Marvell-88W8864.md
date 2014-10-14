@@ -12,14 +12,17 @@ Firmware command calls:
 wlan-v7/driver/linux/ap8xLnxFwcmd.c
 
 functions in ap8xLnxFwcmd.c with 8864 related changes:  
-wlFwSetRate  
-wlFwSetApBeacon  
-wlFwSetChannel  
-wlFwMultiBssApplySettings  
-wlFwSetMaxTxPwr  
-wlFwSetRCcal (probably not that important)  
-wlFwGetTemp (probably not that important)  
-wlFwSetVHTOpMode  
+
+function|ap8x firmware command
+--------|---------------------
+wlFwSetRate|HostCmd_CMD_SET_FIXED_RATE
+wlFwSetApBeacon|HostCmd_CMD_AP_BEACON
+wlFwSetChannel|HostCmd_CMD_SET_RF_CHANNEL  
+wlFwMultiBssApplySettings|FIXME
+wlFwSetMaxTxPwr|HostCmd_ACT_GEN_SET and HostCmd_CMD_SET_REGION_POWER
+wlFwSetRCcal|HostCmd_CMD_RC_CAL (probably not that important)  
+wlFwGetTemp|HostCmd_CMD_GET_TEMP (probably not that important)  
+wlFwSetVHTOpMode|HostCmd_FW_VHT_OP_MODE
 
 ##Firmware command mapping
 
