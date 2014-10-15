@@ -1,0 +1,44 @@
+Tested on OpenWRT McWRT v1.0.5
+
+***
+
+Create a Hurricane Electric Tunnelbroker account.
+
+[HE Tunnelbroker Website](https://www.tunnelbroker.net)
+
+
+Then create a Regular Tunnel with both Routed/64 and Routed/48 IPv6 Prefixes.
+
+[HE Tunnelbroker FAQ](https://ipv6.he.net/certification/faq.php)
+
+***
+
+Find the information needed to setup your IPv6 tunnel. In the pictures below they are the areas blocked out in dark blue.
+
+![Get User ID](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo1.png)
+
+![Get IP Prefixes](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo2.png)
+
+***
+
+Setup your 6in4 Tunnel in OpenWRT
+-
+The below instructions will need to be done at the command line.
+
+```
+uci set network.henet=interface
+uci set network.henet.proto=6in4
+uci set network.henet.peeraddr=Server-IPv4-Address
+uci set network.henet.ip6addr='Client-IPv6-Address'
+uci set network.henet.tunnelid=Tunnel-ID
+uci set network.henet.username=User-ID
+uci set network.henet.password='Your-HE-Website-Password'
+uci commit network
+
+uci set firewall.@zone[1].network='wan henet'
+uci commit firewall
+
+ifup henet
+/etc/init.d/firewall restart
+```
+All that's left to do is reboot your router.
