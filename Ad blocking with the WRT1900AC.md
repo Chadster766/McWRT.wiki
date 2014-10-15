@@ -27,6 +27,3 @@ Run /tmp/dl_hosts.sh from your startup
 
 -gufus
 
-Warning:
--
-@Chadster766 - In v1.0.5 this caused areas of LuCI to fail.
