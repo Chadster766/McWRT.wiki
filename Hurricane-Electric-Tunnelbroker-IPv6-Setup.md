@@ -46,5 +46,8 @@ All that's left to do is reboot your router.
 
 ***
 
-Some pictures of what LuCI should show
+Some pictures of what LuCI should display:
 -
+![LuCI Interfaces](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo3.png)
+
+![LuCI HE 6in4 Interface](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo4.png)
