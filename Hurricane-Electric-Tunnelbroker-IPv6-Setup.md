@@ -43,3 +43,8 @@ ifup henet
 /etc/init.d/firewall restart
 ```
 All that's left to do is reboot your router.
+
+***
+
+Some pictures of what LuCI should show
+-
