@@ -30,6 +30,7 @@ uci set network.henet=interface
 uci set network.henet.proto=6in4
 uci set network.henet.peeraddr=Server-IPv4-Address
 uci set network.henet.ip6addr='Client-IPv6-Address'
+network.henet.ip6prefix='Routed-/48'
 uci set network.henet.tunnelid=Tunnel-ID
 uci set network.henet.username=User-ID
 uci set network.henet.password='Your-HE-Website-Password'
