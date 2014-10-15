@@ -51,3 +51,6 @@ Some pictures of what LuCI should display:
 ![LuCI Interfaces](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo3.png)
 
 ![LuCI HE 6in4 Interface](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo4.png)
+
+***
+**IPv6 ping testing has to happen at a client computer.**
