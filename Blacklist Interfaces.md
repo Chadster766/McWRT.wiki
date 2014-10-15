@@ -1,4 +1,4 @@
-**Tested with OpenWRT McWRT v1.0.5** Pre-release
+**Tested with OpenWRT McWRT v1.0.5**
 
 Blacklist strange interfaces spawned by the proprietary driver
 
