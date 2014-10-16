@@ -53,4 +53,20 @@ Some pictures of what LuCI should display:
 ![LuCI HE 6in4 Interface](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo4.png)
 
 ***
+
+Below is an example of what you should see in the clients "ipconfig":
+```
+Ethernet adapter Local Area Connection:
+
+   Connection-specific DNS Suffix  . : lan
+   IPv6 Address. . . . . . . . . . . : 2001:470:b388::f98
+   IPv6 Address. . . . . . . . . . . : 2001:470:b388:0:c896:74d7:bb45:d3f9
+   Temporary IPv6 Address. . . . . . : 2001:470:b388:0:253d:5dec:6b5f:1190
+   IPv6 Address. . . . . . . . . . . : fd43:9358:f852:0:c896:74d7:bb45:d3f9
+   Link-local IPv6 Address . . . . . : fe80::c896:74d7:bb45:d3f9%16
+   IPv4 Address. . . . . . . . . . . : 192.168.200.2
+   Subnet Mask . . . . . . . . . . . : 255.255.255.0
+   Default Gateway . . . . . . . . . : fe80::b675:eff:fe5a:765e%16
+                                       192.168.200.1
+```
 **IPv6 ping testing has to happen at a client computer.**
