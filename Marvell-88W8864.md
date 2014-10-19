@@ -3,6 +3,14 @@
 * Familiarize myself with mac80211
 * VHT cap IE
 
+## Reading materials
+* http://www.rfwireless-world.com/Articles/WLAN_ac.html
+* [802.11ac: A Survival Guide](http://shop.oreilly.com/product/0636920027768.do) costs money, but a good, concise source of information.   Written by an engineer on the 802.11 working group.
+
+* [The 802.11 subsystems – for kernel developers](https://www.kernel.org/doc/htmldocs/80211/) outdated, but better than nothing.
+* http://lxr.free-electrons.com/source/include/net/mac80211.h
+
+
 ## Scope of work
 Here's the total changes made to the mwl8k driver to add support for the 8764:
 
