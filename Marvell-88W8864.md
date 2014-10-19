@@ -5,7 +5,7 @@
 
 ## Reading materials
 * http://www.rfwireless-world.com/Articles/WLAN_ac.html
-* [802.11ac: A Survival Guide](http://shop.oreilly.com/product/0636920027768.do) costs money, but a good, concise source of information.   Written by an engineer on the 802.11 working group.
+* [802.11ac: A Survival Guide](http://shop.oreilly.com/product/0636920027768.do) [\[free online copy here\]](http://chimera.labs.oreilly.com/books/1234000001739/index.html) costs money, but a good, concise source of information.   Written by an engineer on the 802.11 working group.
 
 * [The 802.11 subsystems – for kernel developers](https://www.kernel.org/doc/htmldocs/80211/) outdated, but better than nothing.
 * http://lxr.free-electrons.com/source/include/net/mac80211.h
