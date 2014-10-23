@@ -6,15 +6,13 @@ There has recently been a good deal of activity around McWrt. This page is inten
 
 **McWRT v1.0.5** is being completed and up loaded to GITHUB.  This will be the newest version of McWRT along with access to packages compiled for WRT1900ac.
 
-**McWRT v1.0.6** is being started.  Goals are:
+**McWRT v1.0.6** is being started with the below planned improvements:
 
 1. Fixed eSata light.  Actually, improve over all indicator lights on the front panel.  Getting eSata light fixed is main reason of doing this work.
 
-2. IPv6 improvements and bug fixes.
-
+2. IPv6 enhancements.
 
 ***
-
 
 Goal:
 -
