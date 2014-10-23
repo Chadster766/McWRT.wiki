@@ -12,8 +12,15 @@ There has recently been a good deal of activity around McWrt. This page is inten
 
 2. IPv6 improvements and bug fixes.
 
-After **McWRT V1.0.6**, the goal is to start back to work on upgrading drivers to work with **Barrier Breaker**, OpenWRT's current release of main line code.  This will bring use closer to the goal of merging McWRT back into OpenWRT.  
 
+***
+
+
+Goal:
+-
+The goal is to start back to work on upgrading drivers to work with **Barrier Breaker**, OpenWRT's current release of main line code.  This will bring use closer to the goal of merging McWRT back into OpenWRT.  
+
+***
 
 # Background to current status  
 
