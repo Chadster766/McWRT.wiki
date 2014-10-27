@@ -4,7 +4,7 @@ Since you landed here, you are trying to access the internal TTL port on your WR
 
 This documentation is written AS IS (any spelling errors included ;-).  If you open your WRT1900ac,  you have voided any warranty there may have been.  If you break it, it is your fault, buy yourself another.  Using this information is for reference only.  It written conversationally to what I found in trying to gain access to TTL port and UBOOT console.  Again, this is for reference only and no warranty is implied.
 
-### To access TTL port on WRT1900ac
+### To gain access to TTL port
 
 1. Remove the antennas.
 
@@ -19,16 +19,23 @@ This documentation is written AS IS (any spelling errors included ;-).  If you o
 6. Remove the top completely.  In doing so you will have to unplug the two antenna leads.  There are small clip join the motherboard and they come right off.
 
 7. At this point, removing the light guides from front is handy.  This way you will not have them in the way as you reassemble later connecting the antenna leads.  There are two black plastic clips on the bottom board on each end of the assembly.  Push them a little with your finger sideways and the should just pop down a little.  Once the clips have pop down a little, you will have space to slide the knife under one end a lift it up and the the other.  BE CAREFUL the actual LEDs are surfaces mounted to board.  You do not want to break them off!
+  
+### Creating a cable to connect to the TTL port
 
-8. Your are done.  The serial port is the white housing on the right hand side of board looking from the front (LED section).  The pins we care about from front to back is 1-Ground, 2-Tx and 4-Rx.
-
-### Creating an cable / connection
+The TTL port is the white housing on the right hand side of board looking from the front (LED section).  The pins we care about from front to back is 1-Ground, 2-Tx and 4-Rx.
 
 These pins are on a standard of 2mm pitch.  Most computer boards and hence connection jumpers use an older standard of 0.1in (2.54mm) pitch.  So finding a connector can be a little tough.  I found a few choices:
-USB header converter: 2mm to 2.54mm used for newer micro ITX boards.  http://www.e-itx.com/acc-usb-254-adap.html
-Also found 2.54mm jumpers that can slide on the pins.  http://www.pololu.com/category/66/female-female-premium-jumper-wires
+USB header converter: 2mm to 2.54mm used for newer micro ITX boards.  http://www.e-itx.com/acc-usb-254-adap.html Also found 2.54mm jumpers that can slide on the pins.  http://www.pololu.com/category/66/female-female-premium-jumper-wires
 
-In the end though I used simple old phone wire, single copper core and a pin for sewing to make a connector/jumper/spring.  Also, I skipped 1-Ground and just use a near by screw holding down the board.  So, only two of these wires were needed.
+In the end though I used simple old phone wire, single copper core and a pin for sewing to make a connector/jumper/spring.  Strip about 4 inches of wire and wrap it tightly to the pointed end of the pin (3-4 wraps.  Cut off the excess.  I found the longer wire gave me the levage I needed to wrap it tightly. 
+
+I only created two of these wires, for Tx and Rx.  I skipped 1-Ground and just use a near-by screw holding down the motherboard for ground.
+
+When you slide them on the actual pins, they may feel loose.  You can tighten them with a pair of needle nose pilers to get a good conneciton.  
+
+I wrapped my wires around the white housing and and down to the front barrel nut of the leg, for holding it tight and giving some strain relief. I then passed out of one of the vent holes on top, so I could reassemable the WRT1900ac and protect it.
+
+WARNING: These wires are a little antenna themselves!  If you do not have them gounded with pull-down resister or in use, by being connected a power on USB-to-TTL adapter, strange things can happen.  An example, my router would not boot, because it was pressing "return" itself, so it was hang waiting on a UBOOT prompt. 
 
 ### Using USB-to-TTL adapter
 
