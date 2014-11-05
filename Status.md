@@ -16,7 +16,7 @@ There has recently been a good deal of activity around McWrt. This page is inten
 
 Goal:
 -
-The goal is to work on upgrading drivers to work with **Barrier Breaker**, OpenWRT's current release of main line code.  This will bring use closer to the goal of merging McWRT back into OpenWRT.  
+The goal is to work on upgrading drivers to work with **Chaos Calmer**, OpenWRT's current release of main line code.  This will bring use closer to the goal of merging McWRT back into OpenWRT.  
 
 ***
 
