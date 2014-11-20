@@ -22,7 +22,7 @@ After the firmware is updated the unit will reboot.
 * Default username: root  
 * Default router password: no password\blank
 
-Default password is not set. The unit will ask you to set a default password after you login to the UI.
+The unit will ask you to set a default password after you login to the UI.
 
 #Returning to stock firmware
 
