@@ -31,3 +31,6 @@ Default password is not set. The unit will ask you to set a default password aft
 1. Select the 'System' Tab, and then 'Backup / Flash Firmware' tab
 1. In the 'Flash new firmware image' section click the 'choose file' button and select your firmware
 1.Click 'flash image'
+
+***
+### If you don't have the USB to TTL cable for firmware recovery you should always flash OpenWRT from the Linksys firmware. This will place the Linksys firmware in the alternate image for manual recovery as shown in this Wiki page [Manually switch to previous firmware](https://github.com/Chadster766/McWRT/wiki/Manually-switch-to-previous-firmware). In this case it's best to switch back and forth for OpenWRT firmware flashing.
