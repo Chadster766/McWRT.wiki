@@ -15,11 +15,12 @@ See: [[Status Page|Status]]
 1. Select Update firmware
 
 After the firmware is updated the unit will reboot.  
-Default IP: 192.168.200.1.  
-Default SSIDs: MAMBA_2G4 and MAMBA_5G2.  
-Default wireless security: WPA2-PSK
-Default wireless password: belkin123
-Default username: root  
+* Default IP: 192.168.200.1 
+* Default SSIDs: MAMBA_2G4 and MAMBA_5G2 
+* Default wireless security: WPA2-PSK
+* Default wireless password: belkin123
+* Default username: root  
+* Default router password: no password\blank
 
 Default password is not set. The unit will ask you to set a default password after you login to the UI.
 
