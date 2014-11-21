@@ -40,7 +40,7 @@ After the transfer finishes, you should be at the Marvell>> prompt. If you are n
 `nand write 2000000 0 e0000`
 
 10.	If the above commands complete successfully we are ready to reboot the router. At the Marvell>> prompt issue the following command:
-Reset
+`reset`
 
 11.	In the same terminal window you should see the router booting up and stopping at the Marvell>> prompt
 
