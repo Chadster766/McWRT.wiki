@@ -15,7 +15,7 @@ Actual compilation of kwboot:
 and make note of the number after /dev/ttyUSB (it usually is 0)
 set the following bits to the adapter:
 `chmod 666 /dev/ttyUSB0`
-7.	Now let’s get down to the interesting part: getting the router to boot from the UART image:
+7.	Now let’s get down to the interesting part: getting the router to boot from the UART image. In the Terminal windows issue the following command:
 `./kwboot –a –t /dev/ttyUSB0 –b u-boot-uart.kwb`
 Note of the arguments used in the command above:
 -a = use Armada XP timings
