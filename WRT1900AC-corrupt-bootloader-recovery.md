@@ -24,10 +24,10 @@ Note of the arguments used in the command above:
 After the transfer finishes, you should be at the Marvell>> prompt. If you are not, power off the router, disconnect the USB-TTL adapter from the PC and get get back to step 3.
 8.	If you are at the Marvell>> prompt, set up TFTP server on the PC (I used Ubuntu’s tftpd package) and put the u-boot-nand.kwb file in its tftpboot folder.
 9.	Set your PC IP address to 192.168.1.2 then issue the following commands in the terminal window at the Marvell>> prompt (one at a time):
-`setenv ipaddr 192.168.1.1`
-`setenv serverip 192.168.1.2`
-`tftp 2000000 u-boot-nand.kwb`
-`nand erase 0 e0000`
+`setenv ipaddr 192.168.1.1`;
+`setenv serverip 192.168.1.2`;
+`tftp 2000000 u-boot-nand.kwb`;
+`nand erase 0 e0000`;
 `nand write 2000000 0 e0000`
 10.	If the above commands complete successfully we are ready to reboot the router. At the Marvell>> prompt issue the following command:
 Reset
