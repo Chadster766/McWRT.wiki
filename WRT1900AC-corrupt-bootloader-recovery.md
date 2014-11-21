@@ -36,8 +36,8 @@ Reset
 13.	At the Marvell>> prompt issue the following commands
 `tftp 192.168.1.2` then
 `get <firmware image name>`
-14.	VERY IMPORTANT! Do NOT issue run_nandboot or run_altnandboot commands, they will brick the router again and send you to step 3. Instead, the following command is to be used:
-`run_linksysnandboot` (if it fails, issue run_linksysaltnansdboot)
+14.	VERY IMPORTANT! After transfer completes successfully, do NOT issue run_nandboot or run_altnandboot commands, they will brick the router again and send you to step 3. Instead, the following command is to be used:
+`run_linksysnandboot` (if it fails, issue `run_linksysaltnansdboot`)
 15.	Leave the router to boot fully up then open its http management page to make sure it is running correctly.
 16.	Power off the router and remove the USB-TTL adapter from the router.
 17.	Power on the router.
