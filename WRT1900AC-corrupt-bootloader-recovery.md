@@ -34,7 +34,7 @@ Reset
 11.	In the same terminal window you should see the router booting up and stopping at the Marvell>> prompt
 12.	Download the firmware image for WRT1900AC (either the stock image or McWRT) and save it to the tftpboot directory.
 13.	At the Marvell>> prompt issue the following commands
-`tftp <IP address of your PC>`
+`tftp 192.168.1.2` then
 `get <firmware image name>`
 14.	VERY IMPORTANT! Do NOT issue run_nandboot or run_altnandboot commands, they will brick the router again and send you to step 3. Instead, the following command is to be used:
 `run_linksysnandboot` (if it fails, issue run_linksysaltnansdboot)
