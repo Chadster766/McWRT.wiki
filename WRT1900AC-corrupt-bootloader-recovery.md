@@ -22,7 +22,7 @@ and make note of the number after /dev/ttyUSB (it usually is 0)
 set the following bits to the adapter:
 `chmod 666 /dev/ttyUSB0`
 
-7.	Now let’s get down to the interesting part: getting the router to boot from the UART image. In the Terminal windows issue the following command:
+7.	Now let’s get down to the interesting part: getting the router to boot from the UART image. In the Terminal window issue the following command:
 `./kwboot –a –t /dev/ttyUSB0 –b u-boot-uart.kwb`
 Note of the arguments used in the command above:
 -a = use Armada XP timings
@@ -51,7 +51,7 @@ After the transfer finishes, you should be at the Marvell>> prompt. If you are n
 `get <firmware image name>`
 
 14.	VERY IMPORTANT! After transfer completes successfully, do NOT issue `run flash_pri_image` or `run flash_alt_image` commands, they will brick the router again and send you to step 3. Instead, the following command is to be used:
-`run_linksysnandboot` (if it fails, issue `run_linksysaltnansdboot`)
+`run_linksysnandboot` (if it fails, issue `run_linksysaltnandboot`)
 
 15.	Leave the router to boot fully up then open its http management page to make sure it is running correctly.
 
