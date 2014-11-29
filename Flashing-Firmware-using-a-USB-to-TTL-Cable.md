@@ -1,6 +1,6 @@
 Requirements:
 -
-1. A working "USB to TLL" connection to the WRT1900AC
+1. A working "USB to TTL" connection to the WRT1900AC
 2. A working serial interface like Putty or Tera Term
 3. A TFTP Server running on a client workstation connected to the WRT1900AC LAN port
 4. The TFTP Server client workstation Local Area Connection configured with IP Address 192.168.200.2
