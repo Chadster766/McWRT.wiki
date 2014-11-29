@@ -8,3 +8,8 @@ boot
 ```
 
 This fixes the below failure:
+
+```
+Shutting Down Marvell Ethernet Driver
+System halted
+```
