@@ -32,7 +32,7 @@ The current sticking point with regards to including WRT1900ac support in OpenWR
 
 ### Wifi
 
-McWRT currently uses a GPLed Marvell driver for wifi support [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv).  For a number of reasons, this driver cannot be made part of mainline OpenWRT.  Some documentation about the effort to develop a driver that can be made part of mainline OpenWRT  follows:
+McWRT currently uses a GPLed Marvell driver for wifi support [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv).  For a number of reasons, this driver cannot be made part of mainline OpenWRT.  Some information about the effort to develop a driver that can be made part of mainline OpenWRT  follows:
 
 [[Marvell 88W8864|Marvell-88W8864]]
 
