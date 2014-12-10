@@ -31,6 +31,9 @@ McWrt is currently working on **Attitude Adjustment**. Several people have been 
 The current sticking point with regards to including WRT1900ac support in OpenWRT is the availability and quality of the necessary open source drivers.
 
 ### Wifi
+
+McWRT currently uses a GPLed Marvell driver for wifi support [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv).  For a number of reasons, this driver cannot be made part of mainline OpenWRT.  Some documentation about the effort to develop a driver that can be made part of mainline OpenWRT  follows:
+
 [[Marvell 88W8864|Marvell-88W8864]]
 
 mmilburn: I was initially pretty concerned about the wlan driver.  But after some more looking around, I'm more confident that we can achieve a working OpenWRT compatible driver.  Read this: https://lists.openwrt.org/pipermail/openwrt-devel/2014-April/025066.html
