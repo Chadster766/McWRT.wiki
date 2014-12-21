@@ -15,7 +15,7 @@ https://www.hidemyass.com/vpn-config
 
 vpn-config.zip
 
-Use WinSCP to transfer the unmodified "*.ovpn" config file you want to use to the "/root" directory on the router which should be the default when WinSCP logs into the router as root.
+Use WinSCP to transfer the unmodified "*.ovpn" config file you want to use to the "/root" directory on the router which should be the default when WinSCP logs into the router as root. I recommend using a UPD HMA config file for performance and reliability.
 
 ## Use Putty to SSH into the router and follow the below instructions
 
@@ -47,7 +47,7 @@ System => Startup => Local Startup
 ```
 # Put your custom commands here that should be executed once
 # the system init finished. By default this file does nothing.
-openvpn --config /root/USA.NewYork.Albany_LOC1S14.UDP.ovpn
+openvpn --config /root/hma-config-file-name-you-want-to-use.ovpn
 
 exit 0
 ```
