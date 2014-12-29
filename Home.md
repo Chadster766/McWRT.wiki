@@ -7,7 +7,7 @@ There are a number of issues related to the WRT1900AC which prevent inclusion in
 See: [[Status Page|Status]]
 
 # Quick Install
-1. Download the current release image of [McWRT v1.0.5] (https://github.com/Chadster766/McWRT/releases/tag/v1.0.5). The image is called "openwrt-armadaxp--jffs2-128k.img".  Older and pre-releases are also availalbe on the general [release page] (https://github.com/Chadster766/McWRT/releases). 
+1. Download the current release image of [McWRT AAv1.0.8] (https://github.com/Chadster766/McWRT/releases/tag/AAv1.0.8). The image is called "openwrt-armadaxp--jffs2-128k.img".  Older and pre-releases are also availalbe on the general [release page] (https://github.com/Chadster766/McWRT/releases). 
 1. Login to WRT1900AC local UI
 1. Navigate to the Connectivity tab
 1. Select Manual firmware update
