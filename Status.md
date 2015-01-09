@@ -32,12 +32,13 @@ The current sticking point with regards to including WRT1900ac support in OpenWR
 
 ### Wifi
 
-McWRT currently uses a GPLed Marvell driver for wifi support [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv).  For a number of reasons, this driver cannot be made part of mainline OpenWRT.  Some information about the effort to develop a driver that can be made part of mainline OpenWRT  follows:
+McWRT currently uses a GPLed Marvell driver for wifi support [mrvl_wlan_v7drv](https://github.com/TheDgtl/mrvl_wlan_v7drv).  For a number of reasons, this driver cannot be made part of mainline OpenWRT.  
+
+As of 2014/12/24 Marvell provided a driver, mwlwifi to OpenWRT.  Kaloz pushed this driver into trunk.
+
+Some old information about the effort to develop a driver follows:
 
 [[Marvell 88W8864|Marvell-88W8864]]
-
-mmilburn: As of 2014/12/19 I have good news and bad news.  I had some communication with Marvell developers, and they confirmed that 88W8864 support will be coming to a driver that is currently used by OpenWRT, the mwl8k driver.  They were not able to specify a release date.  The bad news is that our attempt to add support for the 88W8864 is not going swimmingly.  The current firmwares we have implement APIs that are very different from the API used in mwl8k.  This means that any open driver using our current firmwares will be significantly different from mwl8k.  That would hurt our chances to push this new driver upstream to either OpenWRT or the kernel.
-We WILL get an open driver that can be used by OpenWRT, we're just kinda hamstrung at the moment.
 
 ### Switch
 Marvell 88E6172.  Almost identical to the 88E6171.  Claudio Leite wrote a driver that works with the 88E6171.  As of 2014/12/19 we've got this driver working with our switch.  We're doing some more testing, and are aiming to push our changes into mainline OpenWRT before the Chaos Calmer release.
