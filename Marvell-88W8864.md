@@ -1,3 +1,4 @@
+#Superseded by mwlwifi!
 ## TODO
 * Figure out what AMPDU is all about
 * Familiarize myself with mac80211
