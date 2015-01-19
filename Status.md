@@ -1,4 +1,4 @@
-# Draft
+# Draft - Out of Date
 There has recently been a good deal of activity around McWrt. This page is intended to be central reference about the status of various aspects of the projects.
 
 
