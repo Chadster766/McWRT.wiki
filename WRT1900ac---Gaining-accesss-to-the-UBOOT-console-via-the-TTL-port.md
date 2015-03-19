@@ -22,7 +22,7 @@ This documentation is written AS IS (any spelling errors included ;-).  If you o
   
 ### Creating a cable to connect to the TTL port
 
-The TTL port is the white housing on the right hand side of board looking from the front (LED section).  The pins we care about from front to back is 1-Ground, 2-Tx and 4-Rx.
+The TTL port is the white housing on the right hand side of board looking from the front (LED section).  The pins we care about from front to back is 1-Ground, 2-Rx and 4-Tx.
 
 These pins are on a standard of 2mm pitch.  Most computer boards and hence connection jumpers use an older standard of 0.1in (2.54mm) pitch.  So finding a connector can be a little tough.  I found a few choices:
 USB header converter: 2mm to 2.54mm used for newer micro ITX boards.  http://www.e-itx.com/acc-usb-254-adap.html Also found 2.54mm jumpers that can slide on the pins.  http://www.pololu.com/category/66/female-female-premium-jumper-wires
