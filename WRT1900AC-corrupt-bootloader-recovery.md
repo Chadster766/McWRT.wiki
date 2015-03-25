@@ -4,7 +4,7 @@ My beloved WRT1900AC got its bootloader corrupt after a bluescreen during firmwa
 
 2.	A USB-TTL adapter (get one from Amazon, Ebay, etc…). I used an old Nokia DKU-5 cable stripped off at the phone end.
 
-3.	Download kwboot from here: http://www.protechs-online.com/downloads/McWRT/Images/UBootRecoveryImages/kwboot/kwboot.tar.bz2 and save it to your home directory (to keep command lines short). First of all get root acces in the Terminal. Type `sudo -i` and press Enter, then install kwboot by going to the location you saved it to (Home directory in my case)
+3.	Download kwboot from here: http://www.protechs-online.com/downloads/McWRT/Images/UBootRecoveryImages/kwboot/kwboot.tar and save it to your home directory (to keep command lines short). First of all get root acces in the Terminal. Type `sudo -i` and press Enter, then install kwboot by going to the location you saved it to (Home directory in my case)
 `cd /home/test/`
 Unzip the archive
 `tar –xvf kwboot.tar`
