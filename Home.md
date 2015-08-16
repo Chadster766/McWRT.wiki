@@ -18,8 +18,10 @@ See: [[Status Page|Status]]
 
 After the firmware is updated the unit will reboot.  
 * Default IP: 192.168.200.1 
+* Prior to V2.0 Default SSIDs: MAMBA_2G4 and MAMBA_5G2
 * Default SSIDs: MCWRT-WPA2-2.4 and MCWRT-WPA2-5.0
 * Default wireless security: WPA2-PSK
+* Prior to V2.0 Default wireless password: belkin123
 * Default wireless password: mcwrt123
 * Default username: root  
 * Default router password: no password\blank
