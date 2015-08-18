@@ -9,7 +9,7 @@ For a complete history of OpenWrt on WRT1900AC, please refer to the forums at [l
 See: [[Status Page|Status]]
 
 # Quick Install
-1. Download the current release image of [McWRT V2.0] (https://github.com/Chadster766/McWRT/releases/tag/V2.0). The image is called "openwrt-armadaxp--jffs2-128k.img".  Older and pre-releases are also availalbe on the general [release page] (https://github.com/Chadster766/McWRT/releases). 
+1. Download the current release image of [McWRT] (https://github.com/Chadster766/McWRT/releases). The image is called "openwrt-armadaxp--jffs2-128k.img".  Older and pre-releases are also availalbe on the general [release page] (https://github.com/Chadster766/McWRT/releases). 
 1. Login to WRT1900AC local UI
 1. Navigate to the Connectivity tab
 1. Select Manual firmware update
