@@ -27,10 +27,10 @@ Change to the proper build directory.
 cd McWRT/attitude_adjustment/
 ```
 
-Update package feeds.
+Extract package feeds.
 
 ```
-./update.sh
+tar -xf feeds.tar
 ```
 
 Change line 20 of file package/feeds/packages/cyrus-sasl/Makefile
