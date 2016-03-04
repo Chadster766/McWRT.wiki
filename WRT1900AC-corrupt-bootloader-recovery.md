@@ -28,7 +28,7 @@ set the following bits to the adapter:
 
 or
 
-'./kwboot -B 115200 -t /dev/ttyUSB0 -b u-boot-uart.kwb -a'
+`./kwboot -B 115200 -t /dev/ttyUSB0 -b u-boot-uart.kwb -a`
 
 and power on the router.
 Note of the arguments used in the command above:
