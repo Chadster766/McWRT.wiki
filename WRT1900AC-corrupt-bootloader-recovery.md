@@ -1,5 +1,5 @@
 ### New instructions and u-boot binaries are available in my McDebian wiki
-https://github.com/Chadster766/McDebian/wiki/C.-U%E2%80%90Boot-Recovery
+https://github.com/Chadster766/McDebian/wiki/C.-U%E2%80%90Boot-Recovery#uboot-recovery
 
 My beloved WRT1900AC got its bootloader corrupt after a bluescreen during firmware update. Reviving it took me 2 weeks and countless hours of reading various bits and pieces of info on the web but it wouldn't have been possible without the help of Stefan Roel from the authors of u-boot (http://www.denx.de). To keep things short and concise, this is how anyone in the same situation as me can revive it.
 
