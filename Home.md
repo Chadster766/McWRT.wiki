@@ -1,3 +1,6 @@
+# New forum community available for Linksys and other networking products
+http://chadster766.com/forums/index.php
+
 Welcome to the McWRT Repository Wiki! McWrt is a branch of OpenWRT which focuses on issues related to the linksys WRT1900AC.
 
 # Purpose
