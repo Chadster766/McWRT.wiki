@@ -18,17 +18,17 @@ sed -i 's/service_start \/usr\/bin\/minidlna -f \"$MINIDLNA_CONFIG_FILE\"/servic
 
 **4. Find out where your USB hard drive got mounted**
 
-![USB Got Mounted to picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna3.PNG)
+![USB Got Mounted to picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna3.PNG)
 
 **5. Set the Minidlna database to be stored on the hard drive**
 
-![Minidlna database storage location picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna4.PNG)
+![Minidlna database storage location picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna4.PNG)
 
 **6. Enable Minidlna and set the media directory**
 
-![Minidlna media enable picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna5.PNG)
+![Minidlna media enable picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna5.PNG)
 
-![Minidlna media directory picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna6.PNG)
+![Minidlna media directory picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna6.PNG)
 
 **7. Save and Apply**
 
@@ -36,10 +36,10 @@ sed -i 's/service_start \/usr\/bin\/minidlna -f \"$MINIDLNA_CONFIG_FILE\"/servic
 
 **9. Double check that the Minidlna service is enabled for startup. If not enable it and click Submit.**
 
-![Minidlna enabled for startup picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna2.PNG)
+![Minidlna enabled for startup picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna2.PNG)
 
 ***
 
 **Unfortunately on the Attitude Adjustment version of OpenWRT you will have to Restart the minidlna init script to update you media index upon router reboot and possibly after adding new media content.**
 
-![Restart the minidlna init script picture](http://www.protechs-online.com/downloads/McWRT/Images/minidlna7.PNG)
+![Restart the minidlna init script picture](http://www.mccuesoft.com/downloads/McWRT/Images/minidlna7.PNG)
