@@ -15,9 +15,9 @@ Then create a Regular Tunnel with both Routed/64 and Routed/48 IPv6 Prefixes.
 
 Find the information needed to setup your IPv6 tunnel. In the pictures below they are the areas blocked out in dark blue.
 
-![Get User ID](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo1.png)
+![Get User ID](http://www.mccuesoft.com/downloads/McWRT/Images/HETunInfo1.png)
 
-![Get IP Prefixes](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo2.png)
+![Get IP Prefixes](http://www.mccuesoft.com/downloads/McWRT/Images/HETunInfo2.png)
 
 ***
 
@@ -48,9 +48,9 @@ All that's left to do is reboot your router.
 
 Some pictures of what LuCI should display:
 -
-![LuCI Interfaces](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo3.png)
+![LuCI Interfaces](http://www.mccuesoft.com/downloads/McWRT/Images/HETunInfo3.png)
 
-![LuCI HE 6in4 Interface](http://www.protechs-online.com/downloads/McWRT/Images/HETunInfo4.png)
+![LuCI HE 6in4 Interface](http://www.mccuesoft.com/downloads/McWRT/Images/HETunInfo4.png)
 
 ***
 
