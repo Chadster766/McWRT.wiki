@@ -35,7 +35,7 @@ The unit will ask you to set a default password after you login to the UI.
 
 #Returning to stock firmware
 
-1.  Download stock firmware from http://support.linksys.com/en-us/support/routers/WRT1900AC . I recommend release [ 1.1.8.164461] (http://www.protechs-online.com/downloads/FW_WRT1900AC_1.1.8.164461_prod.img)
+1.  Download stock firmware from http://support.linksys.com/en-us/support/routers/WRT1900AC . I recommend release [ 1.1.8.164461] (http://www.mccuesoft.com/downloads/FW_WRT1900AC_1.1.8.164461_prod.img)
 1. Login to the WRT1900AC web UI
 1. Select the 'System' Tab, and then 'Backup / Flash Firmware' tab
 1. In the 'Flash new firmware image' section click the 'choose file' button and select your firmware
